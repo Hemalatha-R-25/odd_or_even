@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+    <head>
+        <title>odd or even</title>
+    </head>
+    <body>
+        
+        <h1 style="font-size: larger;font-weight: 500;"><b>FIND THE NUMBER IS ODD OR EVEN</b></h1>
+        <div id="inputSection">
+         <label for="num">Number</label><br>
+        <input type="number" id="num"name="num"><br><br>
+        <button onclick="oddOrEven()">click me</button>
+        </div>
+        <p id="demo"></p>
+        <script>
+            function oddOrEven(){
+            let x=Number(document.getElementById("num").value);
+                if(x%2==0)
+            {
+                document.getElementById("demo").innerHTML=x+" is "+" even";
+            }
+            else{
+                document.getElementById("demo").innerHTML=x+" is "+"odd";
+            }
+            document.getElementById("inputSection").style.display = "none";
+            }
+            
+        </script>
+    </body>
+</html>
